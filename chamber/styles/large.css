@@ -229,3 +229,26 @@ font-size: 18px;
 
 
 }
+
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+  .discover-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "one two"
+      "three four"
+      "five six"
+      "seven eight";
+  }
+}
+
+@media screen and (min-width: 641px) {
+  .discover-card img {
+    transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
+  }
+
+  .discover-card img:hover {
+    filter: saturate(1.12);
+    transform: scale(1.025);
+    box-shadow: 0 8px 18px rgba(29, 77, 112, .28);
+  }
+}
