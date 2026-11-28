@@ -2,6 +2,14 @@
 
 @media screen and (min-width: 60em){
 
+    .discover-gallery {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-areas:
+        "one two three"
+        "four five six"
+        "seven seven eight";
+    }
+
     .directory-cards.grid {
       grid-template-columns: repeat(3, minmax(0, 1fr));
     }
