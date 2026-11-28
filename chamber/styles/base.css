@@ -1405,6 +1405,15 @@ img {
     flex: 1;
   }
 
+  .discover-page {
+    --directory-blue: #1d4d70;
+    --directory-blue-dark: #163d59;
+  }
+
+  .discover-page .home-footer {
+    background: var(--directory-blue);
+  }
+
   .discover-heading {
     margin-bottom: 1rem;
   }
@@ -1433,6 +1442,9 @@ img {
       "seven"
       "eight";
     gap: 1rem;
+    min-height: 0;
+    margin: 0;
+    border: 0;
   }
 
   .discover-card {
@@ -1473,7 +1485,7 @@ img {
 
   .discover-card address {
     margin-bottom: .5rem;
-    color: #276490;
+    color: var(--directory-blue);
     font-size: .9rem;
     font-style: normal;
   }
@@ -1489,7 +1501,7 @@ img {
     padding: .65rem 1rem;
     border: 0;
     border-radius: .3rem;
-    background: #276490;
+    background: var(--directory-blue);
     color: #fff;
     font-weight: 700;
     cursor: pointer;

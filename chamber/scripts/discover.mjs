@@ -4,7 +4,7 @@ const gallery = document.querySelector("#discover-gallery");
 const visitMessage = document.querySelector("#visit-message");
 
 if (gallery) {
-  gallery.replaceChildren(...discoverItems.map((item) => {
+  gallery.replaceChildren(...discoverItems.map((item, index) => {
     const card = document.createElement("section");
     card.className = "discover-card";
 
@@ -17,7 +17,9 @@ if (gallery) {
     image.alt = `${item.name} in La Boca`;
     image.width = 300;
     image.height = 200;
-    image.loading = "lazy";
+    image.loading = index === 0 ? "eager" : "lazy";
+    image.fetchPriority = index === 0 ? "high" : "auto";
+    image.decoding = "async";
     figure.append(image);
 
     const address = document.createElement("address");

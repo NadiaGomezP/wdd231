@@ -9,7 +9,7 @@ export const discoverItems = [
     name: "La Bombonera",
     address: "Brandsen 805, La Boca",
     description: "The iconic home stadium of Boca Juniors hosts tours, matches, and one of Buenos Aires' most passionate football traditions.",
-    image: "bombonera.webp"
+    image: "bombonera-480.webp"
   },
   {
     name: "Teatro de la Ribera",
@@ -27,7 +27,7 @@ export const discoverItems = [
     name: "Usina del Arte",
     address: "Agustín R. Caffarena 1, La Boca",
     description: "A former power station transformed into a major concert hall and arts center with exhibitions and performances.",
-    image: "usina.webp"
+    image: "usina-480.webp"
   },
   {
     name: "Museo Benito Quinquela Martín",
