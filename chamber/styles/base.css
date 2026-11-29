@@ -1426,6 +1426,8 @@ img {
   .visit-message {
     margin: 0;
     padding: .8rem 1rem;
+    box-sizing: border-box;
+    min-height: calc(2.3em + 1.6rem + 1px);
     border-left: 5px solid #ec9a29;
     background: #fff4dd;
   }
@@ -1442,6 +1444,7 @@ img {
       "six"
       "seven"
       "eight";
+    grid-template-rows: repeat(8, minmax(510px, auto));
     gap: 1rem;
     min-height: 0;
     margin: 0;
@@ -1516,6 +1519,37 @@ img {
         "three four"
         "five six"
         "seven eight";
+      grid-template-rows: repeat(4, minmax(510px, auto));
+    }
+  }
+
+  @media screen and (min-width: 361px) and (max-width: 449px) {
+    .discover-gallery {
+      grid-template-rows: repeat(8, minmax(480px, auto));
+    }
+  }
+
+  @media screen and (min-width: 450px) and (max-width: 539px) {
+    .discover-gallery {
+      grid-template-rows: repeat(8, minmax(450px, auto));
+    }
+  }
+
+  @media screen and (min-width: 540px) and (max-width: 640px) {
+    .discover-gallery {
+      grid-template-rows: repeat(8, minmax(430px, auto));
+    }
+  }
+
+  @media screen and (min-width: 720px) and (max-width: 899px) {
+    .discover-gallery {
+      grid-template-rows: repeat(4, minmax(480px, auto));
+    }
+  }
+
+  @media screen and (min-width: 900px) and (max-width: 1024px) {
+    .discover-gallery {
+      grid-template-rows: repeat(4, minmax(450px, auto));
     }
   }
 
@@ -1526,6 +1560,7 @@ img {
         "one two three"
         "four five six"
         "seven seven eight";
+      grid-template-rows: repeat(3, minmax(480px, auto));
     }
   }
 
