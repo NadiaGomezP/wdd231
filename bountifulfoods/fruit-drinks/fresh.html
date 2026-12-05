@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Choose three fruits and create a custom Bountiful Foods drink with our fresh fruit guide.">
+    <meta name="author" content="Nadia Peralta Diaz">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Build a Fruit Drink | Bountiful Foods">
+    <meta property="og:description" content="Explore fruit details and choose ingredients for a custom Bountiful Foods drink.">
+    <meta property="og:image" content="https://nadiagomezp.github.io/wdd231/bountifulfoods/images/principal-img-large.webp">
+    <meta property="og:url" content="https://nadiagomezp.github.io/wdd231/bountifulfoods/fruit-drinks/fresh.html">
+    <title>Build a Fruit Drink | Bountiful Foods</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/normalize.css">
+    <link rel="stylesheet" href="../styles/base.css">
+    <link rel="stylesheet" href="../styles/medium.css">
+    <link rel="stylesheet" href="../styles/large.css">
+    <script src="../scripts/site.js" defer></script>
+    <script type="module" src="../scripts/fresh.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="../index.html" aria-label="Bountiful Foods home">
+          <img src="../images/bountiful-foods.webp" alt="" width="500" height="500">
+          <span>Bountiful Foods</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-icon" aria-hidden="true">☰</span>
+        </button>
+        <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="../index.html">Home</a>
+          <a href="fresh.html" aria-current="page">Fresh</a>
+          <a href="../about-us/about-us.html">About Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="page-shell">
+      <header class="page-heading">
+        <p class="eyebrow">Fresh, just the way you like it</p>
+        <h1>Build a fruit drink</h1>
+        <p>Choose three fruits and tell us how to reach you. Your order details will appear on the next page.</p>
+      </header>
+
+      <section class="order-section" aria-labelledby="order-title">
+        <div class="section-heading">
+          <p class="eyebrow">Your custom blend</p>
+          <h2 id="order-title">Choose your ingredients</h2>
+        </div>
+        <p id="fruit-status" class="status-message" role="status" aria-live="polite">Loading the fruit list…</p>
+        <form class="drink-form" action="../order/confirmation.html" method="get">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="first-name">First name</label>
+              <input id="first-name" name="firstName" type="text" autocomplete="given-name" maxlength="60" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30" required>
+            </div>
+            <div class="form-field">
+              <label for="fruit-one">Fruit choice 1</label>
+              <select id="fruit-one" name="fruit1" required disabled>
+                <option value="">Loading fruit choices…</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="fruit-two">Fruit choice 2</label>
+              <select id="fruit-two" name="fruit2" required disabled>
+                <option value="">Loading fruit choices…</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="fruit-three">Fruit choice 3</label>
+              <select id="fruit-three" name="fruit3" required disabled>
+                <option value="">Loading fruit choices…</option>
+              </select>
+            </div>
+            <div class="form-field form-field-wide">
+              <label for="instructions">Special instructions <span>(optional)</span></label>
+              <textarea id="instructions" name="instructions" rows="4" maxlength="500"></textarea>
+            </div>
+          </div>
+          <button class="button" id="order-submit" type="submit" disabled>Review your order</button>
+        </form>
+      </section>
+
+      <section class="fruit-section" aria-labelledby="fruit-guide-title">
+        <div class="section-heading">
+          <p class="eyebrow">Explore the ingredients</p>
+          <h2 id="fruit-guide-title">Fruit guide</h2>
+          <p>Learn about the fruits available for your blend. Select a fruit to view its nutrition details.</p>
+        </div>
+        <div class="fruit-grid" id="fruit-grid"></div>
+      </section>
+
+      <dialog class="fruit-dialog" id="fruit-dialog" aria-labelledby="fruit-dialog-title">
+        <div class="dialog-inner">
+          <form method="dialog">
+            <button class="dialog-close" type="submit" aria-label="Close fruit details">Close</button>
+          </form>
+          <h2 id="fruit-dialog-title"></h2>
+          <dl id="fruit-dialog-details" class="nutrition-list"></dl>
+        </div>
+      </dialog>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <a class="footer-brand" href="../index.html">Bountiful Foods</a>
+          <address>Carlsbad, California<br>Serving Southern California</address>
+        </div>
+        <div class="footer-links">
+          <a href="../about-us/about-us.html">About Us</a>
+          <a href="../attributions.html">Attributions</a>
+        </div>
+        <p class="copyright">&copy; <span data-current-year>2026</span> Bountiful Foods</p>
+      </div>
+    </footer>
+  </body>
+</html>

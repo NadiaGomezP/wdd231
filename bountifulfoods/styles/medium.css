@@ -1,128 +1,68 @@
-/* ---------------------------------------------------------------------------- */
-/* ---------------------------------- BASE ---------------------------------- */
-/* ---------------------------------------------------------------------------- */
+@media (min-width: 48rem) {
+  .header-inner {
+    flex-wrap: nowrap;
+    padding: 0.75rem 0;
+  }
 
-@media screen and (min-width: 48em){
-    .site-name-container h1{
-        margin-top: 3rem;
-        font-size: 2rem;
-    }
+  .menu-toggle {
+    display: none;
+  }
 
-    .navBar a {
-        font-size: 21px;
-    }
+  .site-nav {
+    display: flex;
+    flex-basis: auto;
+    flex-direction: row;
+    justify-content: flex-end;
+    padding: 0;
+  }
 
-    .company-text {
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-    }
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: stretch;
+  }
 
-    .footer-logo {
-        display: flex;
-        align-items: center;
-    }
-}
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
 
-/* ---------------------------------------------------------------------------- */
-/* ---------------------------------- HOME ---------------------------------- */
-/* ---------------------------------------------------------------------------- */
+  .hero-image img {
+    height: auto;
+  }
 
-@media screen and (min-width: 48em){
-    .main-content h1 {
-        font-size: 4rem;
-    }
+  .intro-section,
+  .about-section {
+    grid-template-columns: minmax(0, 1.4fr) minmax(15rem, 0.8fr);
+    align-items: center;
+  }
 
-    .grid-container{
-        grid-template-columns: 1fr 1fr 1fr 1fr;
-    }
+  .feature-grid,
+  .fruit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 
-    .grid-information{
-        grid-column: 1/3;
-    }
+  .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 
-    .grid-call-action{
-        grid-column: 3/5;
-    }
+  .form-field-wide {
+    grid-column: 1 / -1;
+  }
 
-    .grid-call-action .button-3{
-        margin-top: 2rem;
-    }
+  .nutrition-list,
+  .order-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 
-    .grid-social .social-links{
-        margin-top: 4rem;
-    }
+  .footer-inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
 
-    .grid-card{
-        grid-column: 4/5;
-    }
-
-    .grid-weather{
-        grid-column: 2/4;
-    }
-}
-
-
-/* ---------------------------------------------------------------------------- */
-/* ---------------------------------- FRESH ---------------------------------- */
-/* ---------------------------------------------------------------------------- */
-
-@media screen and (min-width: 48em){
-    .modal_content {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        justify-items: center;   
-    }
-
-    .container-fresh{
-        width: 500px;
-    }
-
-}
-
-/* ---------------------------------------------------------------------------- */
-/* ---------------------------------- ABOUT US ---------------------------------- */
-/* ---------------------------------------------------------------------------- */
-
-@media screen and (min-width: 48em){
-    .info-list{
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-        text-align: center;
-    }
-
-    .info-list ul{
-        list-style-type: none;
-        padding: 0;
-    }
-
-
-    .info-img{
-        margin-left: auto;
-        margin-bottom: auto;
-        margin-top: auto;
-    }    
-}
-
-
-/* ---------------------------------------------------------------------------- */
-/* ---------------------------------- CONTACT ---------------------------------- */
-/* ---------------------------------------------------------------------------- */
-
-@media screen and (min-width: 48em){
-    .container-contact{
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-        text-align: center;
-    }
-
-    .img-contact{
-        margin-left: auto;
-        margin-right: auto;
-        max-width: 600px;
-    }
-    
-    .img-contact img{
-        width: 500px;
-    }
+  .copyright {
+    grid-column: 1 / -1;
+  }
 }

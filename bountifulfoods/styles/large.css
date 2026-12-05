@@ -1,42 +1,28 @@
-/* ---------------------------------------------------------------------------- */
-/* ---------------------------------- BASE ----------------------------------- */
-/* ---------------------------------------------------------------------------- */
+@media (min-width: 64rem) {
+  .page-shell {
+    margin: 1.5rem auto;
+    padding: 2.5rem;
+  }
 
-@media screen and (min-width: 60em){
-    .site-name-container h1{
-        margin-top: 3rem;
-        font-size: 3rem;
-    }
+  .hero {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  }
 
-    .navBar{
-        display: flex;
-        align-items: end;
-    }    
+  .hero-copy h1 {
+    font-size: clamp(3rem, 5vw, 5rem);
+  }
 
+  .feature-grid,
+  .fruit-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr auto 1fr;
+  }
+
+  .copyright {
+    grid-column: auto;
+    justify-self: end;
+  }
 }
-
-/* ---------------------------------------------------------------------------- */
-/* ---------------------------------- HOME----------------------------------- */
-/* ---------------------------------------------------------------------------- */
-
-@media screen and (min-width: 60em){
-    .main-content h1 {
-        font-size: 6rem;
-    }
-}
-
-
-/* ---------------------------------------------------------------------------- */
-/* ---------------------------------- FRESH ----------------------------------- */
-/* ---------------------------------------------------------------------------- */
-
-@media screen and (min-width: 60em){
-    .fresh-container {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 2rem;
-        margin: 2rem 1.5rem;
-      }     
-      .modal_content {
-        grid-template-columns: 1fr 1fr 1fr;
-}}

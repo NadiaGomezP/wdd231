@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Discover Bountiful Foods, a Carlsbad business offering fresh, locally grown produce and custom fruit drinks across Southern California.">
+    <meta name="author" content="Nadia Peralta Diaz">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bountiful Foods | Fresh, Local Produce">
+    <meta property="og:description" content="Fresh, locally grown produce and custom fruit drinks from Bountiful Foods in Southern California.">
+    <meta property="og:image" content="https://nadiagomezp.github.io/wdd231/bountifulfoods/images/principal-img-large.webp">
+    <meta property="og:url" content="https://nadiagomezp.github.io/wdd231/bountifulfoods/">
+    <title>Bountiful Foods | Fresh, Local Produce</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Bountiful Foods home">
+          <img src="images/bountiful-foods.webp" alt="" width="500" height="500">
+          <span>Bountiful Foods</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-icon" aria-hidden="true">☰</span>
+        </button>
+        <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="fruit-drinks/fresh.html">Fresh</a>
+          <a href="about-us/about-us.html">About Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="page-shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Fresh from Southern California</p>
+          <h1 id="hero-title">Good food, grown close to home.</h1>
+          <p>We bring together fresh produce from local growers and make it easy to enjoy a fruit drink made your way.</p>
+          <a class="button" href="fruit-drinks/fresh.html">Build your fruit drink</a>
+        </div>
+        <picture class="hero-image">
+          <source media="(min-width: 60rem)" srcset="images/principal-img-large.webp">
+          <source media="(min-width: 40rem)" srcset="images/principal-img-medium.webp">
+          <img src="images/principal-img-small.webp" alt="Fresh vegetables arranged around a dark tabletop" width="400" height="392" fetchpriority="high" decoding="async">
+        </picture>
+      </section>
+
+      <section class="intro-section" aria-labelledby="intro-title">
+        <div>
+          <p class="eyebrow">Rooted in the community</p>
+          <h2 id="intro-title">Fresh choices for coastal living</h2>
+          <p>Bountiful Foods is a small Carlsbad business specializing in organic and locally grown foods. We work with nearby farmers and other suppliers to bring fresh produce to communities along the Southern California coast.</p>
+          <a class="text-link" href="about-us/about-us.html">Learn about Bountiful Foods</a>
+        </div>
+        <aside class="drink-count" aria-labelledby="drink-count-title">
+          <h2 id="drink-count-title">Your drink creations</h2>
+          <p class="count-number" data-drink-count>0</p>
+          <p>Orders submitted from this browser</p>
+        </aside>
+      </section>
+
+      <section class="feature-section" aria-labelledby="feature-title">
+        <div class="section-heading">
+          <p class="eyebrow">Made for you</p>
+          <h2 id="feature-title">A simple way to enjoy fresh fruit</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Choose your fruit</h3>
+            <p>Explore a fruit guide and select three ingredients for a custom drink.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Know what goes in</h3>
+            <p>Review fruit families, botanical details, and nutrition information from our data source.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Support local growers</h3>
+            <p>Learn how our Carlsbad roots connect us with the Southern California community.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <a class="footer-brand" href="index.html">Bountiful Foods</a>
+          <address>Carlsbad, California<br>Serving Southern California</address>
+        </div>
+        <div class="footer-links">
+          <a href="about-us/about-us.html">About Us</a>
+          <a href="fruit-drinks/fresh.html">Build a fruit drink</a>
+          <a href="attributions.html">Attributions</a>
+        </div>
+        <p class="copyright">&copy; <span data-current-year>2026</span> Bountiful Foods</p>
+      </div>
+    </footer>
+  </body>
+</html>

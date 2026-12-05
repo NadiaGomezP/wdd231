@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Review the fruit drink order you submitted to Bountiful Foods.">
+    <meta name="author" content="Nadia Peralta Diaz">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Order Details | Bountiful Foods">
+    <meta property="og:description" content="Review the details of your custom Bountiful Foods fruit drink order.">
+    <meta property="og:image" content="https://nadiagomezp.github.io/wdd231/bountifulfoods/images/principal-img-large.webp">
+    <meta property="og:url" content="https://nadiagomezp.github.io/wdd231/bountifulfoods/order/confirmation.html">
+    <title>Order Details | Bountiful Foods</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/normalize.css">
+    <link rel="stylesheet" href="../styles/base.css">
+    <link rel="stylesheet" href="../styles/medium.css">
+    <link rel="stylesheet" href="../styles/large.css">
+    <script src="../scripts/site.js" defer></script>
+    <script src="../scripts/order.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="../index.html" aria-label="Bountiful Foods home">
+          <img src="../images/bountiful-foods.webp" alt="" width="500" height="500">
+          <span>Bountiful Foods</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-icon" aria-hidden="true">☰</span>
+        </button>
+        <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="../index.html">Home</a>
+          <a href="../fruit-drinks/fresh.html">Fresh</a>
+          <a href="../about-us/about-us.html">About Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="page-shell">
+      <section class="order-result" aria-labelledby="result-title">
+        <p class="eyebrow">Bountiful Foods</p>
+        <h1 id="result-title">Your order details</h1>
+        <p id="order-status" class="status-message" role="status" aria-live="polite"></p>
+        <dl id="order-details" class="order-details" hidden>
+          <div><dt>Name</dt><dd id="result-name"></dd></div>
+          <div><dt>Email</dt><dd id="result-email"></dd></div>
+          <div><dt>Phone</dt><dd id="result-phone"></dd></div>
+          <div><dt>Fruit choices</dt><dd id="result-fruits"></dd></div>
+          <div><dt>Special instructions</dt><dd id="result-instructions"></dd></div>
+          <div><dt>Order date</dt><dd id="result-date"></dd></div>
+        </dl>
+        <a class="button" href="../fruit-drinks/fresh.html">Create another drink</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <a class="footer-brand" href="../index.html">Bountiful Foods</a>
+          <address>Carlsbad, California<br>Serving Southern California</address>
+        </div>
+        <div class="footer-links">
+          <a href="../about-us/about-us.html">About Us</a>
+          <a href="../attributions.html">Attributions</a>
+        </div>
+        <p class="copyright">&copy; <span data-current-year>2026</span> Bountiful Foods</p>
+      </div>
+    </footer>
+  </body>
+</html>
